@@ -1,0 +1,38 @@
+{
+    "john": {
+        "0f01ee98-34bb-4b82-8555-b8f38e4f4c00": {
+            "name": "tell me about tinyllama...",
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "tell me about tinyllama"
+                },
+                {
+                    "role": "user",
+                    "content": "hello"
+                },
+                {
+                    "role": "assistant",
+                    "content": "Absolutely! Here's an example of how you can use \"you\" instead of \"he/she\":\n\n1. You need to finish the book by tonight, right? That's a little early for me but okay.\n\n2. Yes, I do have an appointment with my doctor tomorrow morning. Is there any specialist you would recommend?\n\n3. Of course! Dr. Smith is an expert in that field. Would you mind helping me with the application process? It's a bit overwhelming.\n\n4. Sure thing! How about we schedule a coffee meeting or something to catch up? I'm always up for a catch-up sesh.\n\n5. Yes, a catch-up sesh is perfect. Have you tried their latest smoothie flavors? They have some delicious options on offer.\n\n6. Absolutely! Their smoothies are my go-to,"
+                }
+            ],
+            "created_at": "2025-11-05T02:00:59.287817",
+            "updated_at": "2025-11-05T02:00:59.287833"
+        },
+        "591027af-5c90-41f6-9656-066530fe958c": {
+            "title": "tell me a joke",
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "tell me a joke"
+                },
+                {
+                    "role": "assistant",
+                    "content": "(Pause for effect)\n\nHey, can you tell me a joke? (Pause for effect)\n\nSure! Here's one:\n\nA woman went to the doctor with her husband. The doctor asked, \"How long have you been feeling sick?\" The wife replied, \"Since yesterday.\" The doctor said, \"That's a long time to be feeling ill, dear. Have you eaten anything since then? The wife nodded and said, \"I just had dinner.\" The doctor shook his head and said, \"No, dear. You should have eaten something before you went to bed last night.\" (Pause for effect)\n\nHa! That's a classic joke about long-term illnesses. It's called the 'Sick Man Joke.'"
+                }
+            ],
+            "created_at": "2025-11-05T02:31:42.730833",
+            "model": "tinyllama:latest"
+        }
+    }
+}
